@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 178" fill="none">
+  <title>A star glowing in a brass lantern among fern leaves</title>
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#ffd787" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#ffac4a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#ffe19c"/>
+      <stop offset="1" stop-color="#dc7f42"/>
+    </linearGradient>
+    <g id="fern" stroke="#8db9a5" stroke-width="1.6" stroke-linecap="round">
+      <path d="M91 150Q51 144 35 99"/>
+      <path d="M37 104Q22 100 25 84Q39 92 37 104ZM47 122Q23 123 19 108Q37 108 47 122ZM48 121Q37 106 47 92Q56 104 48 121ZM64 138Q37 143 32 129Q49 126 64 138ZM64 137Q51 123 61 109Q70 122 64 137ZM79 145Q61 159 52 149Q64 140 79 145Z" fill="#477f78"/>
+    </g>
+    <path id="spark" d="M0-9Q1-1 6 0Q1 1 0 9Q-1 1-6 0Q-1-1 0-9" fill="#ffe0a5"/>
+  </defs>
+  <circle cx="110" cy="89" r="89" fill="url(#glow)"/>
+  <use href="#fern"/>
+  <use href="#fern" transform="translate(220) scale(-1 1)"/>
+  <g fill="#ffc483">
+    <circle cx="46" cy="53" r="2"/><circle cx="61" cy="72" r="1.5"/>
+    <circle cx="147" cy="28" r="1.5"/><circle cx="185" cy="78" r="2"/>
+  </g>
+  <use href="#spark" x="65" y="32"/>
+  <use href="#spark" x="171" y="53"/>
+  <use href="#spark" transform="translate(32 70) scale(.65)"/>
+  <g stroke="#f8c27c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M103 45C88 28 97 14 110 14S132 28 117 45"/>
+    <path fill="#73463e" d="M99 54V40H121V54M73 68L93 49H127L147 68Z"/>
+    <path fill="url(#glass)" d="M78 69H142L136 137H84Z"/>
+    <path fill="#613c3a" d="M85 135H135L144 146L141 152H79L76 146Z"/>
+    <path d="M76 69H144M87 77L91 125M133 77L129 125M85 144H135" stroke="#ffde99"/>
+  </g>
+  <path d="M110 78L116 95L132 96L119 107L123 123L110 114L97 123L101 107L88 96L104 95Z" fill="#fff9dc" stroke="#f5b95a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M74 163H146" stroke="#d7b687" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+</svg>
